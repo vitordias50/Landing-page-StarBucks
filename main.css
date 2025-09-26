@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(img/fundo.jpg);
+    background-size: cover;
+    background-position: center;
+    font-family: 'poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #f4f4f4;
+    line-height: 1.6;
+    padding-top: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+    overflow-x: hidden;
+}
+
+.caixa-conteudo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.caixa-textos {
+    width: 600px;
+}
+
+h2 {
+    color: #f4f4f4;
+    font-weight: 600;
+    font-size: 60px;
+}
+
+.texto-starbucks {
+    color: #017143;
+    font-weight: 900;
+    font-size: 70px;
+}
+
+.paragrafo {
+    font-size: 16px;
+    color: #f4f4f4;
+}
+
+button {
+    background-color: #017143;
+    color: #f4f4f4;
+    margin-top: 30px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 40px;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: #014d35;
+}
+
+.logo {
+    width: 80px;
+}
+
+.caixa-imagem {
+    width: 600px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 200px;
+
+}
+.imagem-copo {
+    width: 340px;
+}
+
+.caixa-menu {
+    display: flex;
+    justify-content: center;
+}
+
+.botao-menu {
+    width: 80px;
+    margin: 10px;
+    cursor: pointer;
+    
+}
+
+.botao-menu {
+    width: 60px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.botao-menu:hover {
+    transform: scale(1.2) rotate(-5deg);
+}
+
+.circulo {
+    background-color: #017143;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    clip-path: circle(600px at right 800px);
+    z-index: -1;
+}
+
